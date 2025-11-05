@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ColorSplash</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+</resources>
